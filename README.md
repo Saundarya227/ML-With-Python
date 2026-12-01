@@ -15,6 +15,9 @@ This repository contains my Machine Learning programs implemented using Python a
 | 01 | Simple Linear Regression |
 | 02 | Linear Regression |
 | 03 | Multiple Linear Regression |
+| 04 | Logistic  Regression |
+| 05 | Multiple Logistic  Regression |
+| 06 | Decision Tree Classification |
 
 
 ## Objective
