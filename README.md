@@ -19,6 +19,7 @@ This repository contains my Machine Learning programs implemented using Python a
 | 05 | Multiple Logistic  Regression |
 | 06 | Decision Tree Classification |
 | 07 | K-Nearest Neighbors (KNN) classification  |
+| 08 | Support Vector Machine Classification |
 
 
 ## Objective
